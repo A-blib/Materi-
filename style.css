@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@800&display=swap");
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+header{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px;
+    height: 70px;
+    color: white;
+}
+
+.judul h1{
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #00c6ff, #a855f7, #ff4d8d);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+
+nav{
+    width: 500px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;  
+    height: 100%;
+    padding: 0px 30px;
+    align-content: center;
+}
+
+nav a:hover{
+    background-color: white;
+    color: black;
+}
+
+
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.wrap{
+    padding: 20px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-right{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrap-image{
+    width: 450px;
+    height: 600px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.wrap-image img{
+    width: 100%;
+    height: 100%;
+
+}
+
+.hero-left{
+    width: 50%;
+}
+
+.hero-left h1{
+    font-size: 80px;
+}
+
+
+.hero-text{
+    height: 45%;
+    width: 90%;
+    font-size: 21px;
+    font-family: serif;
+    margin-top: 20px;
+}
+
+.hero-button{
+    height: 8%;
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+
+
+
+.hero-button button{
+    height: 100%;
+    width: 100px;
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: capitalize;
+    border: none;
+}
+
+
+.hero-button button:nth-child(2){
+    background-color: black;
+    color: white;
+}
+
+.hero-button button:nth-child(1):hover{
+    background-color: black;
+    color: white;
+}
+
+
+.hero-button button:nth-child(2):hover{
+    background-color: white;
+    color: black;
+}
